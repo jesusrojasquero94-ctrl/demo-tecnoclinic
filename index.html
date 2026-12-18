@@ -45,6 +45,8 @@ a{color:inherit}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.84) 0%,rgba(0,0,0,.62) 42%,rgba(0,0,0,.28) 80%,rgba(0,0,0,.18) 100%),linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 62%,rgba(0,0,0,.6) 100%)}
 .hero header,.hero .body{text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero>*{position:relative;z-index:2}
+.hero>.ph{position:absolute;z-index:0}
+.hero:after{z-index:1}
 header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
 .brand{font:700 clamp(18px,2vw,24px)/1.1 var(--fh);text-decoration:none;letter-spacing:-.01em}
 nav{display:flex;gap:28px;align-items:center}
