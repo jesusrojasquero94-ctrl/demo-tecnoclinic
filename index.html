@@ -6,130 +6,172 @@
 <title>Autoservicios Tecnoclinic 2011 · Taller mecánico integral en Caracas</title>
 <meta name="description" content="Mantenimiento, diagnóstico y repuestos en un mismo lugar, con trabajos supervisados por el dueño.">
 <meta name="robots" content="noindex">
+<meta property="og:title" content="Autoservicios Tecnoclinic 2011 · Taller mecánico integral en Caracas">
+<meta property="og:description" content="Mantenimiento, diagnóstico y repuestos en un mismo lugar, con trabajos supervisados por el dueño.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1727893119356-1702fe921cf9?auto=format&fit=crop&w=1200&q=80">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#EFF1F3;--ink:#111418;--acc:#D62828;--band:#111418;--bandink:#EFF1F3;
---fh:"Archivo",Georgia,serif;--fb:"Inter",system-ui,sans-serif;--edge:clamp(20px,5vw,72px);--r:10px;
+--fh:"Archivo",Georgia,serif;--fb:"Inter",system-ui,sans-serif;--edge:clamp(20px,5vw,72px);--r:14px;
 --ease:cubic-bezier(.2,.8,.2,1);--in:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto}
 body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--fb);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
 a{color:inherit}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:6px;z-index:50}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:6px;z-index:60}
 .skip:focus{left:8px}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
 .wrap{padding-inline:var(--edge);max-width:1440px;margin-inline:auto}
-.demo{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:8px var(--edge)}
+.demo{position:relative;z-index:30;background:#0d0d0d;color:#f2f2f2;font-size:13px;text-align:center;padding:8px var(--edge)}
 .demo a{text-decoration:underline;text-underline-offset:2px}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
-.brand{font:700 clamp(18px,2vw,22px)/1.1 var(--fh);text-decoration:none;letter-spacing:-.01em}
-nav{display:flex;gap:28px;align-items:center}
-nav a.l{text-decoration:none;font-weight:500;font-size:15px;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size 150ms var(--ease)}
-nav a.l:hover{background-size:100% 1px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px/1 var(--fb);text-decoration:none;border:1.5px solid var(--ink);transition:transform 150ms var(--ease),background-color 150ms var(--ease),color 150ms var(--ease)}
-.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
-.btn.s{background:transparent;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px/1 var(--fb);text-decoration:none;border:1.5px solid transparent;transition:transform 150ms var(--ease),background-color 150ms var(--ease),color 150ms var(--ease),border-color 150ms var(--ease)}
+.btn.p{background:var(--acc);color:#fff}
+.btn.p:hover{filter:brightness(1.08)}
+.btn.g{border-color:rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.08);backdrop-filter:blur(4px)}
+.btn.g:hover{background:#fff;color:#111}
+.btn.s{border-color:var(--ink);color:var(--ink)}
 .btn.s:hover{background:var(--ink);color:var(--bg)}
 @media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-1px)}}
 .btn:active{transform:translateY(1px) scale(.985);transition-duration:90ms}
-nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-.hero{min-height:calc(100svh - 110px);display:grid;align-content:center;gap:28px;padding-block:40px 56px;border-bottom:1.5px solid var(--ink)}
-.kind{font-weight:600;font-size:15px;letter-spacing:.02em;color:var(--acc)}
-h1{font:700 clamp(44px,8.2vw,124px)/.98 var(--fh);letter-spacing:-.03em;max-width:none}
-h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 34px);color:#fff;display:flex;flex-direction:column;overflow:hidden;background:#111}
+.hero .ph{position:absolute;inset:0}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.74) 0%,rgba(0,0,0,.48) 45%,rgba(0,0,0,.12) 85%),linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,0) 60%,rgba(0,0,0,.6) 100%)}
+.hero header,.hero .body{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero>*{position:relative;z-index:2}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
+.brand{font:700 clamp(18px,2vw,24px)/1.1 var(--fh);text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:28px;align-items:center}
+nav a.l{text-decoration:none;font-weight:500;font-size:15px;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size 150ms var(--ease)}
+nav a.l:hover{background-size:100% 1px}
+nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.hero .body{margin-top:auto;padding-block:40px clamp(48px,8vh,96px);display:grid;gap:22px}
+.kind{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:.02em}
+.kind:before{content:"";width:28px;height:2px;background:var(--acc)}
+h1{font:700 clamp(46px,7.6vw,118px)/.96 var(--fh);letter-spacing:-.03em;max-width:16ch;text-wrap:balance}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.07em}
 h1 .ln>span{display:inline-block}
-.lead{font-size:clamp(18px,1.6vw,21px);max-width:46ch}
-.fact{display:inline-flex;align-items:center;gap:10px;font-weight:600}
-.fact:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.lead{font-size:clamp(18px,1.6vw,21px);max-width:44ch;opacity:.92}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
-section{padding-block:clamp(72px,10vw,128px)}
-h2{font:700 clamp(34px,4.6vw,64px)/1.02 var(--fh);letter-spacing:-.02em;margin-bottom:40px;max-width:18ch}
-.visit{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
-.addr{font:600 clamp(26px,3.2vw,44px)/1.1 var(--fh);letter-spacing:-.01em;margin-bottom:32px}
-dl{display:grid;gap:0;border-top:1.5px solid var(--ink)}
-dl div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
-dt{font-weight:500}dd{font-variant-numeric:tabular-nums}
-.note{font-size:14px;opacity:.7;margin-top:12px}
-.tel{display:inline-block;margin-top:28px;font:600 22px/1 var(--fb);text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;padding-bottom:4px;transition:background-size 150ms var(--ease)}
-.tel:hover{background-size:100% 2px}
-.map{border:1.5px solid var(--ink);border-radius:var(--r);overflow:hidden;aspect-ratio:1/1;background:color-mix(in srgb,var(--ink) 8%,var(--bg))}
-.map iframe{width:100%;height:100%;border:0;display:block}
-.offer{background:var(--band);color:var(--bandink)}
-.offer ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid currentColor}
-.offer li{padding:28px 24px 32px 0;border-bottom:1px solid color-mix(in srgb,currentColor 30%,transparent)}
-.offer li:nth-child(3n+2),.offer li:nth-child(3n){padding-left:24px;border-left:1px solid color-mix(in srgb,currentColor 30%,transparent)}
-.offer h3{font:600 clamp(22px,2.2vw,30px)/1.15 var(--fh);margin-bottom:8px}
-.offer p{opacity:.85}
-.moment{height:220vh;padding:0;position:relative}
+.fact{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.fact b{display:inline-grid;place-items:center;background:var(--acc);color:#fff;border-radius:999px;padding:4px 10px;font-size:14px}
+/* info strip */
+.info{background:var(--band);color:var(--bandink)}
+.info .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:clamp(24px,4vw,56px);padding-block:clamp(36px,5vw,56px)}
+.info h2{font:600 13px/1 var(--fb);letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin:0 0 14px}
+.info p,.info dd,.info dt{font-size:17px}
+.info .big{font:600 clamp(22px,2.2vw,30px)/1.2 var(--fh)}
+.info dl div{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}
+.info dd{font-variant-numeric:tabular-nums;font-weight:600}
+.info a.tel{display:inline-block;font:600 22px/1.2 var(--fb);text-decoration:none;margin-bottom:14px}
+section{padding-block:clamp(80px,10vw,136px)}
+.h2{font:700 clamp(36px,4.8vw,68px)/1.02 var(--fh);letter-spacing:-.02em;max-width:18ch;margin-bottom:16px}
+.sub{max-width:52ch;opacity:.8;margin-bottom:48px}
+/* offer cards */
+.cards{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2vw,28px)}
+.cards.n4{grid-template-columns:repeat(4,1fr)}
+.card{background:color-mix(in srgb,var(--ink) 4%,var(--bg));border-radius:var(--r);overflow:hidden;transition:transform 150ms var(--ease),box-shadow 150ms var(--ease)}
+.card .im{aspect-ratio:4/3;overflow:hidden;background:color-mix(in srgb,var(--ink) 10%,var(--bg))}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 600ms var(--ease)}
+.card .tx{padding:20px 22px 26px}
+.card h3{font:600 clamp(21px,1.8vw,26px)/1.15 var(--fh);margin-bottom:6px}
+.card p{opacity:.78;font-size:16px}
+@media (hover:hover) and (pointer:fine){.card:hover{transform:translateY(-2px);box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}.card:hover img{transform:scale(1.03)}}
+.note{font-size:14px;opacity:.65;margin-top:22px}
+/* moment */
+.moment{height:220vh;padding:0;position:relative;background:var(--ink);color:var(--bg)}
 .moment .pin{position:sticky;top:0;min-height:100svh;display:grid;align-content:center}
-.moment p{font:700 clamp(38px,6.4vw,96px)/1.04 var(--fh);letter-spacing:-.025em;max-width:20ch}
-.moment p span{opacity:.16;transition:opacity 200ms var(--ease)}
+.moment p{font:700 clamp(38px,6.2vw,94px)/1.05 var(--fh);letter-spacing:-.025em;max-width:19ch}
+.moment p span{opacity:.18;transition:opacity 200ms var(--ease)}
 .moment p span.on{opacity:1}
-.contact{border-top:1.5px solid var(--ink);text-align:left}
-.contact .lead{margin-bottom:32px}
-footer{border-top:1.5px solid var(--ink);padding-block:32px 110px;font-size:14px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
-.bar{position:fixed;left:0;right:0;bottom:0;display:none;grid-template-columns:repeat(3,1fr);background:var(--ink);z-index:20}
-.bar a{color:var(--bg);text-decoration:none;text-align:center;padding:16px 6px;font-weight:600;font-size:15px;min-height:52px}
-.bar a+a{border-left:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
-@media (max-width:900px){.visit{grid-template-columns:1fr}.offer ul{grid-template-columns:1fr 1fr}
-.offer li,.offer li:nth-child(n){padding:24px 16px 28px 0;border-left:0}
-.offer li:nth-child(2n){padding-left:16px;border-left:1px solid color-mix(in srgb,currentColor 30%,transparent)}
-.map{aspect-ratio:4/3}}
-@media (max-width:640px){nav a.l{display:none}.offer ul{grid-template-columns:1fr}.offer li:nth-child(n){padding:22px 0;border-left:0}
-.bar{display:grid}.hero{min-height:calc(100svh - 150px)}footer{padding-bottom:96px}}
+/* gallery */
+.gal{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:clamp(12px,1.6vw,22px);height:min(78vh,760px)}
+.gal figure{overflow:hidden;border-radius:var(--r);background:color-mix(in srgb,var(--ink) 10%,var(--bg))}
+.gal figure:first-child{grid-row:1/3}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 600ms var(--ease)}
+@media (hover:hover) and (pointer:fine){.gal figure:hover img{transform:scale(1.03)}}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:center}
+.addr{font:700 clamp(30px,3.6vw,52px)/1.06 var(--fh);letter-spacing:-.015em;margin-bottom:28px}
+.map{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:color-mix(in srgb,var(--ink) 8%,var(--bg))}
+.map iframe{width:100%;height:100%;border:0;display:block}
+/* contact band */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .h2{max-width:16ch}
+.cta .lead{margin-bottom:32px;opacity:.95}
+.cta .btn.w{background:#fff;color:#111}
+.cta .btn.o{border-color:rgba(255,255,255,.8);color:#fff}
+.cta .btn.o:hover{background:#fff;color:#111}
+footer{padding-block:32px 110px;font-size:14px;display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;opacity:.85}
+.bar{position:fixed;left:0;right:0;bottom:0;display:none;grid-template-columns:repeat(3,1fr);background:#111;z-index:40}
+.bar a{color:#fff;text-decoration:none;text-align:center;padding:16px 6px;font-weight:600;font-size:15px;min-height:52px}
+.bar a:nth-child(2){background:var(--acc)}
+@media (max-width:1100px){.cards,.cards.n4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){.info .wrap{grid-template-columns:1fr}.visit{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;height:auto}.gal figure{aspect-ratio:4/3}.gal figure:first-child{grid-column:1/3;grid-row:auto;aspect-ratio:16/10}}
+@media (max-width:640px){nav a.l{display:none}nav .btn{display:none}.cards,.cards.n4{grid-template-columns:1fr}.bar{display:grid}footer{padding-bottom:96px}.hero{min-height:calc(100svh - 52px)}}
 @media (prefers-reduced-motion:no-preference){
 .js h1 .ln>span{transform:translateY(105%);animation:rise 700ms var(--in) forwards}
 .js h1 .ln:nth-child(2)>span{animation-delay:80ms}
 .js .hero .up{opacity:0;transform:translateY(12px);animation:fade 520ms var(--in) forwards}
-.js .hero .d1{animation-delay:380ms}.js .hero .d2{animation-delay:440ms}.js .hero .d3{animation-delay:500ms}}
-@keyframes rise{to{transform:none}}@keyframes fade{to{opacity:1;transform:none}}
+.js .hero .d1{animation-delay:380ms}.js .hero .d2{animation-delay:440ms}.js .hero .d3{animation-delay:500ms}
+.js .hero .ph img{transform:scale(1.05);animation:settle 1100ms var(--in) forwards}}
+@keyframes rise{to{transform:none}}@keyframes fade{to{opacity:1;transform:none}}@keyframes settle{to{transform:none}}
 @media (prefers-reduced-motion:reduce){.moment{height:auto}.moment .pin{position:static;min-height:0;padding-block:96px}.moment p span{opacity:1}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 <div class="demo">Propuesta de sitio web para Autoservicios Tecnoclinic 2011 · Demo preparada por <a href="https://qiuagency.com">Qiu Agency</a></div>
-<div class="wrap">
-<header>
-<a class="brand" href="#main">Autoservicios Tecnoclinic 2011</a>
-<nav aria-label="Principal"><a class="l" href="#visita">Horario</a><a class="l" href="#oferta">En el taller</a><a class="btn p" href="https://wa.me/584241136915?text=Hola%20Autoservicios%20Tecnoclinic%202011%2C%20quiero%20información.">WhatsApp</a></nav>
-</header>
-<main id="main">
 <div class="hero">
+<div class="ph"><img src="https://images.unsplash.com/photo-1727893119356-1702fe921cf9?auto=format&fit=crop&w=2000&q=80" srcset="https://images.unsplash.com/photo-1727893119356-1702fe921cf9?auto=format&fit=crop&w=900&q=80 900w, https://images.unsplash.com/photo-1727893119356-1702fe921cf9?auto=format&fit=crop&w=2000&q=80 2000w" sizes="100vw" alt="Taller mecánico amplio con carros en reparación" fetchpriority="high"></div>
+<header class="wrap" style="width:100%">
+<a class="brand" href="#main">Autoservicios Tecnoclinic 2011</a>
+<nav aria-label="Principal"><a class="l" href="#oferta">En el taller</a><a class="l" href="#visita">Cómo llegar</a><a class="btn g" href="https://wa.me/584241136915?text=Hola%20Autoservicios%20Tecnoclinic%202011%2C%20quiero%20información.">WhatsApp</a></nav>
+</header>
+<main id="main" class="body wrap" style="width:100%">
 <p class="kind">Taller mecánico integral · Caracas</p>
 <h1><span class="ln"><span>Taller mecánico integral</span></span><span class="ln"><span>en Maripérez, Caracas</span></span></h1>
 <p class="lead up d1">Mantenimiento, diagnóstico y repuestos en un mismo lugar, con trabajos supervisados por el dueño.</p>
-<p class="fact up d2">4,3 ★ en Google · 157 reseñas</p>
-<div class="acts up d3"><a class="btn p" href="https://wa.me/584241136915?text=Hola%20Autoservicios%20Tecnoclinic%202011%2C%20quiero%20información.">Agendar mi carro</a><a class="btn s" href="https://www.google.com/maps/search/?api=1&amp;query=Autoservicios+Tecnoclinic+2011,+Av.+principal+de+Maripérez,+Quinta+San+Onofre,+Caracas">Ver cómo llegar</a></div>
-</div>
+<p class="fact up d2"><b>4,3 ★</b> en Google · 157 reseñas</p>
+<div class="acts up d3"><a class="btn p" href="https://wa.me/584241136915?text=Hola%20Autoservicios%20Tecnoclinic%202011%2C%20quiero%20información.">Agendar mi carro</a><a class="btn g" href="#visita">Ver dirección y horario</a></div>
 </main>
 </div>
-<section id="visita"><div class="wrap">
-<h2>Dirección y horario</h2>
-<div class="visit">
-<div>
-<p class="addr">Av. principal de Maripérez, Quinta San Onofre, Caracas</p>
-<dl><div><dt>Lunes a viernes</dt><dd>8:00 – 17:00</dd></div><div><dt>Sábado</dt><dd>8:00 – 14:00</dd></div><div><dt>Domingo</dt><dd>Cerrado</dd></div></dl>
-<p class="note">Horario según la ficha de Google.</p>
-<a class="tel" href="tel:+584241136915">+58 424-113 6915</a>
-</div>
-<div class="map"><iframe title="Mapa de Autoservicios Tecnoclinic 2011" loading="lazy" src="https://www.google.com/maps?q=Autoservicios+Tecnoclinic+2011,+Av.+principal+de+Maripérez,+Quinta+San+Onofre,+Caracas&amp;output=embed"></iframe></div>
-</div>
-</div></section>
-<section id="oferta" class="offer"><div class="wrap">
-<h2>En el taller</h2>
-<ul><li><h3>Mantenimiento</h3><p>Servicio completo y afinación.</p></li><li><h3>Diagnóstico</h3><p>Con equipos para cada falla.</p></li><li><h3>Repuestos y aceites</h3><p>En existencia en el taller.</p></li><li><h3>Sala de espera</h3><p>Con baño y espacio amplio.</p></li></ul>
+<div class="info"><div class="wrap">
+<div><h2>Dirección</h2><p class="big">Av. principal de Maripérez, Quinta San Onofre, Caracas</p></div>
+<div><h2>Horario</h2><dl><div><dt>Lunes a viernes</dt><dd>8:00 – 17:00</dd></div><div><dt>Sábado</dt><dd>8:00 – 14:00</dd></div><div><dt>Domingo</dt><dd>Cerrado</dd></div></dl></div>
+<div><h2>Contacto</h2><a class="tel" href="tel:+584241136915">+58 424-113 6915</a><br><a class="btn p" href="https://wa.me/584241136915?text=Hola%20Autoservicios%20Tecnoclinic%202011%2C%20quiero%20información.">Escribir por WhatsApp</a></div>
+</div></div>
+<section id="oferta"><div class="wrap">
+<h2 class="h2">En el taller</h2>
+<p class="sub">Mantenimiento, diagnóstico y repuestos sin salir del taller.</p>
+<ul class="cards n4"><li class="card"><div class="im"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80" alt="Mantenimiento" loading="lazy" width="900" height="675"></div><div class="tx"><h3>Mantenimiento</h3><p>Servicio completo y afinación.</p></div></li><li class="card"><div class="im"><img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=900&q=80" alt="Diagnóstico" loading="lazy" width="900" height="675"></div><div class="tx"><h3>Diagnóstico</h3><p>Con equipos para cada falla.</p></div></li><li class="card"><div class="im"><img src="https://images.unsplash.com/photo-1771340742493-52fbd5476ccb?auto=format&fit=crop&w=900&q=80" alt="Repuestos y aceites" loading="lazy" width="900" height="675"></div><div class="tx"><h3>Repuestos y aceites</h3><p>En existencia en el taller.</p></div></li><li class="card"><div class="im"><img src="https://images.unsplash.com/photo-1767681092416-bccf9410bda4?auto=format&fit=crop&w=900&q=80" alt="Sala de espera" loading="lazy" width="900" height="675"></div><div class="tx"><h3>Sala de espera</h3><p>Con baño y espacio amplio.</p></div></li></ul>
 </div></section>
 <section class="moment" aria-label="Nuestra forma de trabajar"><div class="pin wrap"><p><span>Abrimos</span> <span>a</span> <span>las</span> <span>ocho,</span> <span>revisamos</span> <span>tu</span> <span>carro</span> <span>y</span> <span>te</span> <span>decimos</span> <span>lo</span> <span>que</span> <span>encontramos</span> <span>antes</span> <span>de</span> <span>tocar</span> <span>nada.</span> </p></div></section>
-<section class="contact"><div class="wrap">
-<h2>Escríbenos por WhatsApp</h2>
-<p class="lead">Te respondemos en horario de atención. También puedes llamar al +58 424-113 6915.</p>
-<div class="acts"><a class="btn p" href="https://wa.me/584241136915?text=Hola%20Autoservicios%20Tecnoclinic%202011%2C%20quiero%20información.">Agendar mi carro</a><a class="btn s" href="tel:+584241136915">Llamar ahora</a></div>
+<section><div class="wrap">
+<h2 class="h2">Servicio completo para tu carro</h2>
+<p class="sub">Fotos de referencia. En la versión final van las fotos de Autoservicios Tecnoclinic 2011.</p>
+<div class="gal"><figure><img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1429772011165-0c2e054367b8?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1527383418406-f85a3b146499?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy"></figure></div>
 </div></section>
-<footer class="wrap"><span>Autoservicios Tecnoclinic 2011 · Av. principal de Maripérez, Quinta San Onofre, Caracas</span><span>Sitio de muestra preparado por Qiu Agency · qiuagency.com</span></footer>
+<section id="visita" style="padding-top:0"><div class="wrap visit">
+<div>
+<h2 class="h2" style="font-size:clamp(20px,1.6vw,22px);font-family:var(--fb);letter-spacing:.1em;text-transform:uppercase;opacity:.7">Cómo llegar</h2>
+<p class="addr">Av. principal de Maripérez, Quinta San Onofre, Caracas</p>
+<div class="acts"><a class="btn s" href="https://www.google.com/maps/search/?api=1&amp;query=Autoservicios+Tecnoclinic+2011,+Av.+principal+de+Maripérez,+Quinta+San+Onofre,+Caracas">Abrir en Google Maps</a></div>
+</div>
+<div class="map"><iframe title="Mapa de Autoservicios Tecnoclinic 2011" loading="lazy" src="https://www.google.com/maps?q=Autoservicios+Tecnoclinic+2011,+Av.+principal+de+Maripérez,+Quinta+San+Onofre,+Caracas&amp;output=embed"></iframe></div>
+</div></section>
+<section class="cta"><div class="wrap">
+<h2 class="h2">Escríbenos por WhatsApp</h2>
+<p class="lead">Te respondemos en horario de atención. También puedes llamar al +58 424-113 6915.</p>
+<div class="acts"><a class="btn w" href="https://wa.me/584241136915?text=Hola%20Autoservicios%20Tecnoclinic%202011%2C%20quiero%20información.">Agendar mi carro</a><a class="btn o" href="tel:+584241136915">Llamar ahora</a></div>
+</div></section>
+<footer class="wrap"><span>Autoservicios Tecnoclinic 2011 · Av. principal de Maripérez, Quinta San Onofre, Caracas</span><span>Fotos referenciales (Unsplash) · Sitio de muestra preparado por Qiu Agency</span></footer>
 <nav class="bar" aria-label="Acciones rápidas"><a href="tel:+584241136915">Llamar</a><a href="https://wa.me/584241136915?text=Hola%20Autoservicios%20Tecnoclinic%202011%2C%20quiero%20información.">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Autoservicios+Tecnoclinic+2011,+Av.+principal+de+Maripérez,+Quinta+San+Onofre,+Caracas">Cómo llegar</a></nav>
 <script>
 (function(){var m=document.querySelector('.moment');if(!m)return;var w=m.querySelectorAll('p span');
